@@ -5,7 +5,7 @@ According to [Ministry's open data page](https://www.just.ee/et/ministeerium-kon
 
 Contains data on companies, non-profit associations, foundations as well as state and local government agencies.
 
-**Description**: Public, free-of-charge data of the Commercial Register: [name of entrepreneur (company), registry code, VAT number, status, address, link to entrepreneur’s data in register]
+**Description**: Public, free-of-charge data of the Commercial Register: name of entrepreneur (company), registry code, VAT number, status, address, link to entrepreneur’s data in register.
 
 |Column|Value|
 | --- | --- |
@@ -18,8 +18,8 @@ Contains data on companies, non-profit associations, foundations as well as stat
 
 
 ## E-Land register
-E-land register is a national register into which all registered immovables in the Republic of Estonia have been entered
-**Description**: Public, free-of-charge open data of the E-Land Register
+E-land register is a national register into which all registered immovables in the Republic of Estonia have been entered.
+**Description**: Public, free-of-charge open data of the E-Land Register.
 
 |Column|Value|
 | --- | --- |
