@@ -16,7 +16,9 @@ Contains:
 ## EduEye (Haridussilm)
 
 https://www.haridussilm.ee/
+
 Various aggregated statistical datasets on education (primary, secondary, tertiary) and research. 
+
 Example - [distribution of students by studies](http://www.haridussilm.ee/?leht=korg_2)
 
 ------
