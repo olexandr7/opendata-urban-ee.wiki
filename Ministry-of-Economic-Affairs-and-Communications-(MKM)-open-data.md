@@ -19,7 +19,7 @@ The purpose of maintaining the register is to gather, store and disclose informa
 
 **Description**: EHR offers multiple denormalized datasets that could be merged together using provided ER diagrams.
 
-**Separate datasets cover**: Addresses, Building and address relationship, Building and cadastre relationship,  Building uses, 
+**Datasets list**: Addresses, Building and address relationship, Building and cadastre relationship,  Building uses, 
 Components of building, Space form of building, Building access points, Building technical specifications, Buildings, 
 Classifications of the building register (KL), Authorized buildings, Premises authorized for construction and use, 
 Energy markings for the building, Consumables (KL), Cadastral units, KL technical data
