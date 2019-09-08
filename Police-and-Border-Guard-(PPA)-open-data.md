@@ -1,3 +1,5 @@
+PPA provides multiple (3) datasets covering offenses related to car road traffic, public policy and property in a public place and property. The source of the data is POLIS information system. 
+
 |Column|Value|
 | --- | --- |
 |Dataset storage| [PPA avaandmed](https://www.politsei.ee/et/avaandmed)|
@@ -6,5 +8,3 @@
 |Data format|.csv|
 |History|Since 2012|
 |Periodicity|Weekly, on Thursday|
-
-PPA provides multiple datasets including 
