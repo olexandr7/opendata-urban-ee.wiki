@@ -1,4 +1,7 @@
-|Column|Value|
+Terviseamet provides 17 datasets that characterize the quality of water/water sources/swimming areas
+
+
+|Details|Values|
 | --- | --- |
 |Dataset storage| [Terviseamet avaandmed](http://vtiav.sm.ee/index.php/?active_tab_id=A)|
 |Metadata storage| [Kirjeldus](http://vtiav.sm.ee/index.php/?active_tab_id=A)| 
@@ -7,4 +10,3 @@
 |Temporality|NA, only latest version kept|
 |Periodicity|NA|
 
-Tervise amet provides 17 datasets that characterize the quality of water/water sources/swimming areas 
