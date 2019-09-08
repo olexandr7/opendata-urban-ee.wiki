@@ -19,6 +19,7 @@ Contains data on companies, non-profit associations, foundations as well as stat
 
 ## E-Land register
 E-land register is a national register into which all registered immovables in the Republic of Estonia have been entered.
+
 **Description**: Public, free-of-charge open data of the E-Land Register.
 
 |Column|Value|
