@@ -6,6 +6,6 @@ https://www.riigiteataja.ee/akt/112032019055 - Social Services and Benefits Regi
 
 https://www.sotsiaalkindlustusamet.ee/et/kvaliteet-jarelevalve/mis-star/juhendid-moisted-ja-koolitused
 
-https://opendata.riik.ee/andmehulgad/sotsiaalteenuste-ja-toetuste-andmeregister-star/ - open datasets available on opendata.riik.ee
+https://opendata.riik.ee/andmehulgad/sotsiaalteenuste-ja-toetuste-andmeregister-star/ - relevant datasets seem to be available only on opendata.riik.ee
 
-[STARi kehtivad parameetrid (27.11.2017 seisuga](https://opendata.riik.ee/downloads/parameeter.csv)
+[STARi kehtivad parameetrid (27.11.2017 seisuga)](https://opendata.riik.ee/downloads/parameeter.csv)
