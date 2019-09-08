@@ -7,4 +7,4 @@ PPA provides multiple (3) datasets covering offenses related to "road traffic", 
 |Data model|...|
 |Data format|.csv|
 |Temporality|Since 2012|
-|Periodicity|Weekly, on Thursday|
+|Refresh rate|Weekly, on Thursday|
