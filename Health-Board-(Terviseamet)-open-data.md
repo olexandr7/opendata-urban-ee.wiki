@@ -1,4 +1,4 @@
-Terviseamet provides 17 datasets that characterize the quality of water/water sources/swimming areas
+Terviseamet provides 17 datasets that characterize the quality of water/water sources/swimming areas. 
 
 
 |Details|Values|
