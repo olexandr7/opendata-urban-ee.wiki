@@ -16,7 +16,7 @@ Tax amounts paid by counties and enterprises.
 
 ## [Enterprise statistics by municipality](https://www.emta.ee/et/kontaktid-ja-ametist/avaandmed-maksulaekumine-statistika/ettevotluse-statistika-kohalike)
 
-Business statistics by local government
+Business statistics by counties (from local governments)
 
 |Column|Value|
 | --- | --- |
