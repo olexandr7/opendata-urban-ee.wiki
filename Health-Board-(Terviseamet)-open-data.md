@@ -8,5 +8,5 @@ Terviseamet provides 17 datasets that characterize the quality of water/water so
 |Data model|...|
 |Data format|.xml|
 |Temporality|NA, only latest version kept|
-|Periodicity|NA|
+|Refresh rate|NA|
 
