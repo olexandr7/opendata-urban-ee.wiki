@@ -1,0 +1,11 @@
+https://www.sm.ee/et/avaandmed
+
+## STAR - Social Service and Benefits Registry (Sotsiaalteenuste ja -toetuste andmeregister)
+
+https://www.riigiteataja.ee/akt/112032019055 - Social Services and Benefits Registry is maintained by Social Insurance Board (Sotsiaalkindlustusamet). 
+
+https://www.sotsiaalkindlustusamet.ee/et/kvaliteet-jarelevalve/mis-star/juhendid-moisted-ja-koolitused
+
+https://opendata.riik.ee/andmehulgad/sotsiaalteenuste-ja-toetuste-andmeregister-star/ - open datasets available on opendata.riik.ee
+
+[STARi kehtivad parameetrid (27.11.2017 seisuga](https://opendata.riik.ee/downloads/parameeter.csv)
