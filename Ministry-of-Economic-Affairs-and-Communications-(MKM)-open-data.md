@@ -53,7 +53,7 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 
 ### Road Traffic Accident Database (MALIS)
 
-**Description**: Case No; Date; Vehicles; Persons; Fatal; Injured; County; Municipality; Settlement; Bus Attendance; Cyclist Attendance; Truck Attendance; Lon; Lat; [2]; Lighting [1]; Lighting [2]; Road Type [1]; Road Type [2]; Road No.; Road km; GPSX; GPSY; Settlement; Street; Crossing Street; House No; ]; Road element [2]; Road structure [1]; Road structure [2]; Curvature of the road;
+**Fileds**: Case No; Date; Vehicles; Persons; Fatal; Injured; County; Municipality; Settlement; Bus Attendance; Cyclist Attendance; Truck Attendance; Lon; Lat; [2]; Lighting [1]; Lighting [2]; Road Type [1]; Road Type [2]; Road No.; Road km; GPSX; GPSY; Settlement; Street; Crossing Street; House No; ]; Road element [2]; Road structure [1]; Road structure [2]; Curvature of the road;
 
 |Details|Values|
 | --- | --- |
@@ -68,7 +68,7 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 
 ### [Public Transport Information System TTRIS](https://www.mnt.ee/et/uhistransport/uhistranspordi-infosusteem)
 
-**Description**:Open dataset contains 7 files - agency.txt, calendar.txt, calendar_dates.txt, feed_info.txt, routes.txt
+**Description**: Open dataset contains 7 files - agency.txt, calendar.txt, calendar_dates.txt, feed_info.txt, routes.txt
 stop_times.txt, stops.txt, trips.txt
 
 |Details|Values|
