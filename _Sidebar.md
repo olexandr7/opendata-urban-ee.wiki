@@ -1,1 +1,0 @@
-* [PPA opendata](https://github.com/olexandr7/opendata-urban-ee/wiki/Police-and-Border-Guard-open-data)
