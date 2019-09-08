@@ -1,4 +1,4 @@
-PPA provides multiple (3) datasets covering offenses related to car road traffic, public policy and property in a public place and property. The source of the data is POLIS information system. 
+PPA provides multiple (3) datasets covering offenses related to "road traffic", "public policy and property in a public place" and "property". The source of the data is POLIS information system. 
 
 |Column|Value|
 | --- | --- |
