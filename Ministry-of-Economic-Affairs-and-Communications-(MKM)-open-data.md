@@ -5,8 +5,8 @@ According to [MKM](https://www.mkm.ee/et/avaandmed), all the open data sets shou
 |Details|Values|
 | --- | --- |
 |Dataset storage| [Avaandmed_ettevotjad](https://mtr.mkm.ee/opendata/avaandmed_ettevotjad.xml)|
-|Metadata storage| [Schema](https://mtr.mkm.ee/avaandmed/schema)| 
-|Data model|...|
+|Dataset description|...|
+|Dataset schema| [Schema](https://mtr.mkm.ee/avaandmed/schema)| 
 |Data format|.xml|
 |Temporality|NA|
 |Refresh rate|NA|
@@ -27,10 +27,10 @@ Energy markings for the building, Consumables (KL), Cadastral units, KL technica
 |Details|Values|
 | --- | --- |
 |Dataset storage| [Ehitisregistri_avaandmed (->go to Aruanded)](https://avaandmed.ehr.ee/)| 
-|Metadata storage| [Avaandmed - seoste kirjeldus](https://avaandmed.ehr.ee/VL_Aruanded_1_TDM.pdf)| 
-|Metadata storage| [Ehitus- ja kasutusloa saanud ehitised](https://avaandmed.ehr.ee/VL_Aruanded_2_ehitised_TDM.pdf)| 
-|Metadata storage| [Ehitus- ja kasutusloa saanud ruumid](https://avaandmed.ehr.ee/VL_Aruanded_3_ruumid_TDM.pdf)| 
-|Data model|...|
+|Dataset description|...|
+|Dataset schema| [Avaandmed - seoste kirjeldus](https://avaandmed.ehr.ee/VL_Aruanded_1_TDM.pdf)| 
+|Dataset schema| [Ehitus- ja kasutusloa saanud ehitised](https://avaandmed.ehr.ee/VL_Aruanded_2_ehitised_TDM.pdf)| 
+|Dataset schema| [Ehitus- ja kasutusloa saanud ruumid](https://avaandmed.ehr.ee/VL_Aruanded_3_ruumid_TDM.pdf)| 
 |Data format|.csv|
 |Temporality|from 1994|
 |Refresh rate|daily|
@@ -44,8 +44,8 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 |Details|Values|
 | --- | --- |
 |Dataset storage| [JVIS avaandmed](https://www.liiklusvalve.ee/report/cvs)|
-|Metadata storage| [JVIS Guide](https://www.liiklusvalve.ee/avaandmed/struktuur.pdf)| 
-|Data model|...|
+|Dataset description| [JVIS Guide](https://www.liiklusvalve.ee/avaandmed/struktuur.pdf)| 
+|Dataset schema|...|
 |Data format|.csv|
 |Temporality|from 2011|
 |Refresh rate|quarterly|
@@ -58,7 +58,8 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 |Details|Values|
 | --- | --- |
 |Dataset storage| [MALIS avaandmed](https://github.com/maanteeamet/opendata/tree/master/MALIS)|
-|Metadata storage| NA|
+|Dataset schema| NA|
+|Dataset description| NA|
 |Classifiers - brakes and emissions| [LIIKLUSREGISTER](https://github.com/maanteeamet/opendata/tree/master/LIIKLUSREGISTER) 
 |Data model|...|
 |Data format|.csv|
@@ -74,8 +75,8 @@ stop_times.txt, stops.txt, trips.txt
 |Details|Values|
 | --- | --- |
 |Dataset storage| [peatus.ee](http://www.peatus.ee/gtfs/)|
-|Metadata storage| [General Transit Feed Specification](https://developers.google.com/transit/gtfs/reference)|
-|Data model|...|
+|Dataset schema| [General Transit Feed Specification](https://developers.google.com/transit/gtfs/reference)|
+|Dataset description|...|
 |Data format|.txt|
 |Temporality|NA|
 |Refresh rate|NA|
