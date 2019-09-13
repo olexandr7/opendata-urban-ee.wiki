@@ -8,8 +8,8 @@ Terviseamet provides 17 datasets that characterize the quality of water/water so
 |Details|Values|
 | --- | --- |
 |Datasets storage| [Terviseamet avaandmed](http://vtiav.sm.ee/index.php/?active_tab_id=A)|
-|Metadata storage| [Kirjeldus](http://vtiav.sm.ee/index.php/?active_tab_id=A)| 
-|Data model|...|
+|Dataset definition|...|
+|Dataset schema| [Kirjeldus](http://vtiav.sm.ee/index.php/?active_tab_id=A)| 
 |Data format|.xml|
 |Temporality|NA, only latest version kept|
 |Refresh rate|NA|
