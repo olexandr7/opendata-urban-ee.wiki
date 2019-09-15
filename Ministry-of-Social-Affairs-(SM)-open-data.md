@@ -2,7 +2,7 @@ https://www.sm.ee/et/avaandmed
 
 ## Health Board (Terviseamet)
 
-Terviseamet provides 17 datasets that characterize the quality of water/water sources/swimming areas. 
+Terviseamet provides 17 datasets that characterize the quality of water/water sources/swimming areas and are extracted from Vee terviseohutuse infosüsteem
 
 
 |Details|Values|
@@ -22,4 +22,12 @@ https://www.sotsiaalkindlustusamet.ee/et/kvaliteet-jarelevalve/mis-star/juhendid
 
 https://opendata.riik.ee/andmehulgad/sotsiaalteenuste-ja-toetuste-andmeregister-star/ - relevant datasets seem to be available only on opendata.riik.ee
 
-[STARi kehtivad parameetrid (27.11.2017 seisuga)](https://opendata.riik.ee/downloads/parameeter.csv)
+|Details|Values|
+| --- | --- |
+|Dataset storage| NA|
+|Dataset definition|NA|
+|Dataset schema|NA| 
+|Dataset classifiers?|[STARi kehtivad parameetrid (27.11.2017 seisuga)](https://opendata.riik.ee/downloads/parameeter.csv)
+|Data format|.csv|
+|Temporality|NA|
+|Refresh rate|NA|
