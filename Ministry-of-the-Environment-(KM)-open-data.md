@@ -3,7 +3,8 @@
 Open data
 https://geoportaal.maaamet.ee/est/Andmete-tellimine/Avaandmed-p487.html
 
-Estonian Address Data System (Aadressiandmete süsteemi)
+Estonian Address Data System (Aadressiandmete süsteemi)  /VÄLJAVÕTTED
+
 http://xgis.maaamet.ee/adsavalik/ads
 
 Real estate transaction statistics (based on Land Registry transactions) 
