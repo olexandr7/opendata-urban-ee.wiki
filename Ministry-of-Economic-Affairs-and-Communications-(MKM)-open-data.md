@@ -5,7 +5,7 @@ According to [MKM](https://www.mkm.ee/et/avaandmed), all the open data sets shou
 |Details|Values|
 | --- | --- |
 |Dataset storage| [Avaandmed_ettevotjad](https://mtr.mkm.ee/opendata/avaandmed_ettevotjad.xml)|
-|Dataset description|...|
+|Dataset description|[MTR](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/mtr)| 
 |Dataset schema| [Schema](https://mtr.mkm.ee/avaandmed/schema)| 
 |Data format|.xml|
 |Temporality|NA|
@@ -27,7 +27,7 @@ Energy markings for the building, Consumables (KL), Cadastral units, KL technica
 |Details|Values|
 | --- | --- |
 |Dataset storage| [Ehitisregistri_avaandmed (->go to Aruanded)](https://avaandmed.ehr.ee/)| 
-|Dataset description|...|
+|Dataset description|[EHR](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/ehr)| 
 |Dataset schema| [Avaandmed - seoste kirjeldus](https://avaandmed.ehr.ee/VL_Aruanded_1_TDM.pdf)| 
 |Dataset schema| [Ehitus- ja kasutusloa saanud ehitised](https://avaandmed.ehr.ee/VL_Aruanded_2_ehitised_TDM.pdf)| 
 |Dataset schema| [Ehitus- ja kasutusloa saanud ruumid](https://avaandmed.ehr.ee/VL_Aruanded_3_ruumid_TDM.pdf)| 
@@ -59,7 +59,7 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 | --- | --- |
 |Dataset storage| [MALIS avaandmed](https://github.com/maanteeamet/opendata/tree/master/MALIS)|
 |Dataset schema| NA|
-|Dataset description| NA|
+|Dataset description|[MALIS](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/malis)|
 |Classifiers - brakes and emissions| [LIIKLUSREGISTER](https://github.com/maanteeamet/opendata/tree/master/LIIKLUSREGISTER) 
 |Data model|...|
 |Data format|.csv|
