@@ -67,7 +67,7 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 |Refresh rate|NA, once so far|
 
 
-### [Public Transport Information System TTRIS](https://www.mnt.ee/et/uhistransport/uhistranspordi-infosusteem)
+### [Public Transport Information System ÜTRIS](https://www.mnt.ee/et/uhistransport/uhistranspordi-infosusteem)
 
 **Description**: Open dataset contains 7 files - agency.txt, calendar.txt, calendar_dates.txt, feed_info.txt, routes.txt
 stop_times.txt, stops.txt, trips.txt
