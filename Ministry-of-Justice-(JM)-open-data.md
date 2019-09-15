@@ -9,8 +9,8 @@ Contains data on companies, non-profit associations, foundations as well as stat
 
 |Column|Value|
 | --- | --- |
-|Dataset storage| [Äriregister](https://avaandmed.rik.ee/andmed/ARIREGISTER/)|
-|Dataset description| NA| 
+|Dataset storage| [Äriregister andmed](https://avaandmed.rik.ee/andmed/ARIREGISTER/)|
+|Dataset description|[Äriregister](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/arireg)|
 |Dataset schema|...|
 |Data format|.csv, .xml|
 |Temporality|NA|
@@ -24,8 +24,8 @@ E-land register is a national register into which all registered immovables in t
 
 |Column|Value|
 | --- | --- |
-|Dataset storage| [Kinnistusraamat](http://avaandmed.rik.ee/andmed/KR/)|
-|Dataset description| NA| 
+|Dataset storage|[Kinnistusraamat andmed](http://avaandmed.rik.ee/andmed/KR/)|
+|Dataset description|[Kinnistusraamat](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/kr)|
 |Dataset schema|...|
 |Data format|.xml|
 |Temporality|NA|
