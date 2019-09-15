@@ -7,6 +7,7 @@ Welcome to the opendata-urban-ee wiki!
 http://www.opengovintelligence.eu/pilots-individual/estonia/
 
 https://rnd-tut.shinyapps.io/EstonianRealEstatePilotOGI/
+
 -----
 
 [Estonian Open Government Data Portal](https://opendata.riik.ee/en/)
