@@ -61,7 +61,6 @@ The purpose of the Traffic Management Information System (JVIS) is the electroni
 |Dataset schema| NA|
 |Dataset description|[MALIS](https://www.riha.ee/Infos%C3%BCsteemid/Vaata/malis)|
 |Classifiers - brakes and emissions| [LIIKLUSREGISTER](https://github.com/maanteeamet/opendata/tree/master/LIIKLUSREGISTER) 
-|Data model|...|
 |Data format|.csv|
 |Temporality|NA|
 |Refresh rate|NA, once so far|
